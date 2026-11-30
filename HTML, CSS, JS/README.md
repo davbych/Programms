@@ -6,6 +6,7 @@ Here, I will be leaving some interesting .html pages of local websites and indiv
 
 Be sure to read the HTML, CSS, JavaScript tutorial:  https://mixelte.github.io/pages/html-css-js/?ysclid=mwvsv8vk6i699286942
 
+<h4> Launch files </h4>
 - .html files can be run by double‑clicking the file itself.
 - .js files can be run via the Windows console or through an Visual Studio Code:
   - download and launch Visual Studio Code
@@ -20,6 +21,7 @@ Be sure to read the HTML, CSS, JavaScript tutorial:  https://mixelte.github.io/p
 
 Обязательно прочтите туториал по HTML, CSS, JavaScript: https://mixelte.github.io/pages/html-css-js/?ysclid=mwvsv8vk6i699286942
 
+<h4> Запуск файлов </h4>
 - Файлы .html можно запускать двойным нажатием на сам файл.
 - Файлы .js можно запускать через консоль Windows или через Visual Studio Code:
   - скачайте и запустите Visual Studio Code
