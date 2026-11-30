@@ -42,7 +42,6 @@ def ahk():
             print(f"| {i}. {name} - {desc}")
         print(f"| {len(active) + 1}. Выключить программу")
         print(f"| {len(active) + 2}. Перезапустить программу\n+", "-" * 25, sep="")
-        pdi.click(1500, 370)
 
         try:
             choice = int(input("Введите номер пункта: "))
