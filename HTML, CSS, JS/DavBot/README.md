@@ -15,7 +15,7 @@ Also check out the JavaScript programming language guide to understand the synta
   - or from terminal Visual Studio Code
    
 -Enter into the console or terminal:
-  - `npm install`
+  - `npm install mineflayer`
   - `npm init -y`
   
 <h4> Launch bot: </h4>
@@ -39,7 +39,7 @@ Also check out the JavaScript programming language guide to understand the synta
   - или через терминал Visual Studio Code
    
 - Введите в консоль или терминал:
-  - `npm install`
+  - `npm install mineflayer`
   - `npm init -y`
 
 <h4> Запустите бота: </h4>
