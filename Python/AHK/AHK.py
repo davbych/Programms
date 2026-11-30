@@ -7,119 +7,13 @@ import time
 def script1():
     pass
 def script2():
-    for i in range(5,0,-1):
-        print("Time left:", i)
-        time.sleep(1)
-    for _ in range(1, 43+1):
-        pdi.press("end")
-        for _ in range(1, 4+1):
-            pdi.press("left")
-        for _ in range(1, 3+1):
-            pdi.press("backspace")
-        pdi.press("9")
-        pdi.press(".")
-        pdi.press("7")
-        pdi.press(".")
-        pdi.press("1")
-        pdi.press("down")
+    pass
 def script3():
-    pdi.keyDown("alt")
-    pdi.keyDown("tab")
-    time.sleep(1)
-    pdi.keyUp("alt")
-    pdi.keyUp("tab")
-def script4(): #Minecraft: Встать по центру круга с радиусом 3 и смотреть ЧЁТКО вниз (0.0; 90.0)
-    pause = 0.3
-    script3() #Alt + Tab
-    for i in range(10):
-        for i in range(4):
-            time.sleep(0.5)
-            pag.moveRel(0, -170, 0.2)
-            pag.mouseDown()
-            time.sleep(pause)
-            pag.mouseUp()
-
-            pag.moveRel(55, -5, 0.2)
-            pag.mouseDown()
-            time.sleep(pause)
-            pag.mouseUp()
-
-            pag.moveRel(-70, 30, 0.2)
-            pag.mouseDown()
-            time.sleep(pause)
-            pag.mouseUp()
-
-            pag.moveRel(70, 0, 0.2)
-            pag.mouseDown()
-            time.sleep(pause)
-            pag.mouseUp()
-
-            pag.moveRel(50, -20, 0.2)
-            pag.mouseDown()
-            time.sleep(pause)
-            pag.mouseUp()
-
-            pag.moveRel(-110, 60, 0.2)
-            pag.mouseDown()
-            time.sleep(pause)
-            pag.mouseUp()
-
-            pag.moveRel(110, 0, 0.2)
-            pag.mouseDown()
-            time.sleep(pause)
-            pag.mouseUp()
-
-            pag.moveRel(60, -40, 0.2)
-            pag.mouseDown()
-            time.sleep(pause)
-            pag.mouseUp()
-
-            pag.moveRel(15, -25, 0.2)
-            pag.mouseDown()
-            time.sleep(pause)
-            pag.mouseUp()
-
-            pag.moveRel(60, 200, 0.2)#x:-185; y:185
-        pag.mouseDown()
-        time.sleep(pause)
-        pag.mouseUp()
+    pass
+def script4():
+    pass
 def script5():
-    minetime = 0.5
-    script3() #Alt + Tab
-    for i in range(20):
-        pag.mouseDown()
-        time.sleep(minetime)
-        pag.mouseUp()
-
-        pag.moveRel(0, 50, duration=0.5)
-        pag.mouseDown()
-        time.sleep(minetime)
-        pag.mouseUp()
-
-        pag.moveRel(0, -90, duration=0.5)
-        pag.mouseDown()
-        time.sleep(minetime)
-        pag.mouseUp()
-
-        pag.moveRel(0, -40, duration=0.5)
-        pag.mouseDown()
-        time.sleep(minetime)
-        pag.mouseUp()
-
-        pag.moveRel(0, -15, duration=0.5)
-        pag.mouseDown()
-        time.sleep(minetime)
-        pag.mouseUp()
-
-        pag.moveRel(0, 0, duration=0.5)
-        pag.mouseDown()
-        time.sleep(minetime)
-        pag.mouseUp()
-
-        pag.moveRel(0, 96, duration=0.5)
-        pag.keyDown("w")
-        time.sleep(0.3)
-        pag.keyUp("w")
+    pass
 def script6():
     pass
 
@@ -133,11 +27,11 @@ pdi.PAUSE = 0.05
 pdi.FAILSAFE = True
 scripts_list = [ #False - скрипт не активен, True - скрипт активен
     ("Скрипт 1", "Действие 1", script1, True),
-    ("Скрипт 2", "9.7.1", script2, False),
-    ("Скрипт 3", "Alt + Tab", script3, True),
-    ("Скрипт 4", "Minecraft (mine 3x3)", script4, True),
-    ("Скрипт 5", "Minecraft (tunnel 1x6)", script5, True),
-    ("Скрипт 6", "Minecraft (craft)", script6, True),
+    ("Скрипт 2", "Действие 2", script2, False),
+    ("Скрипт 3", "Действие 3", script3, True),
+    ("Скрипт 4", "Действие 4", script4, True),
+    ("Скрипт 5", "Действие 5", script5, True),
+    ("Скрипт 6", "Действие 6", script6, True),
 ]
 
 def ahk():
