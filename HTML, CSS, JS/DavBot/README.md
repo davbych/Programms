@@ -14,7 +14,7 @@ Also check out the JavaScript programming language guide to understand the synta
   - from Windows console: `cd /d [disk]:/[path]/DavBot`
   - or from terminal Visual Studio Code
    
-- Введите в консоль или терминал:
+-Enter into the console or terminal:
   - `npm install`
   - `npm init -y`
   
