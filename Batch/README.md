@@ -14,4 +14,8 @@ Be sure to read Batch language tutorial: https://www.wikihow.com/Write-a-Batch-F
 
 Обязательно прочтите туториал по языку Batch: https://www.wikihow.com/Write-a-Batch-File
 
+<h4> Редактирование кода </h4>
+- Код на языке Batch можно редактировать через блокнот, но лучше использовать Visual Studio Code.
+
+<h4> Запуск файлов .bat </h4>
 - Файлы .bat можно запускать двойным нажатием на сам файл.
