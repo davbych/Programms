@@ -4,7 +4,6 @@
 
 The following components are required to assemble the playing field:
 
-|:-:|:-:|
 |Component|Purpose|
 |:-|:-|
 |Arduino UNO|Main plate|
@@ -17,8 +16,8 @@ The following components are required to assemble the playing field:
 
 Для сборки макета для игры необходимы следующие компоненты:
 
-|:-:|:-:|
 |Компонент|Назначение|
+|:-:|:-:|
 |:-|:-|
 |Arduino UNO|Основная плата|
 |Джойстик KY-032|Управление змейкой|
