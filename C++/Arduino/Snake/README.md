@@ -4,7 +4,7 @@
 
 The following components are required to assemble the playing field:
 
-|Компонент|Назначение|
+|Component|Purpose|
 |:-|:-|
 |Arduino UNO|Main plate|
 |Joystick KY-032|Control of Snake|
