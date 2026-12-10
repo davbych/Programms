@@ -12,6 +12,47 @@ The following components are required to assemble the playing field:
 |Buzzer (Passive)|Sounds|
 |2.8`` TFT 320xRGBx240|Display for image|
 
+#### Connection diagrams for each component
+
+- 2.8`` TFT 320xRGBx240
+
+|Display pin|Arduino UNO pin|Purpose|
+|:-|:-|:-|
+|VCC|5V|Power|
+|GND|GND|Ground|
+|CS|D10|Device selection on the SPI-bus|
+|RESET|D8|Сброс контроллера дисплея|
+|DC|D9|Данные или команда|
+|SDI|D11|Данные от Arduino к дисплею|
+|SCK|D13|Тактовый сигнал SPI|
+|SDO|D12|Данные от дисплея|
+|LED|3.3V|Подсветка экрана|
+|T_CS|3.3V|Отключает тач-контроллер|
+
+- Аналоговый джойстик KY-032
+
+|Joystick pin|Arduino UNO pin|Purpose|
+|:-|:-|:-|
+|VCC|5V|Питание|
+|GND|GND|Общая земля|
+|VRX|A0|Ось X|
+|VRY|A1|Ось Y|
+|SW|D2|Кнопка нажатия|
+
+- Кнопка 4PIN
+
+|Button contact|Arduino UNO pin|
+|:-|:-|
+|Ножка 1 (Диагональ)|D5|
+|Ножка 4 (Диагональ)|GND|
+
+- Пассивный зумер
+
+|Пин зумера|Пин Arduino UNO|
+|:-|:-|
+|Длинная ножка (+)|D4|
+|Короткая ножка (-)|GND|
+
 ### RU
 
 Для сборки макета для игры необходимы следующие компоненты:
@@ -43,7 +84,7 @@ The following components are required to assemble the playing field:
 
 - Аналоговый джойстик KY-032
 
-|Пин дисплея|Пин Arduino UNO|Назначение|
+|Пин джойстика|Пин Arduino UNO|Назначение|
 |:-|:-|:-|
 |VCC|5V|Питание|
 |GND|GND|Общая земля|
