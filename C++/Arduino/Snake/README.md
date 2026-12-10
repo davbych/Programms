@@ -7,7 +7,7 @@ The following components are required to assemble the playing field:
 |Component|Purpose|
 |:-|:-|
 |Arduino UNO|Main plate|
-|Joystick KY-032|Control of Snake|
+|Joystick KY-032|Control of Snake, pause|
 |Button 4PIN|Restart game|
 |Buzzer (Passive)|Sounds|
 |2.8`` TFT 320xRGBx240|Display for image|
@@ -19,7 +19,7 @@ The following components are required to assemble the playing field:
 |Компонент|Назначение|
 |:-|:-|
 |Arduino UNO|Основная плата|
-|Джойстик KY-032|Управление змейкой|
+|Джойстик KY-032|Управление змейкой, пауза|
 |Кнопка 4PIN|Рестарт игры|
 |Зуммер (Пассивный)|Звуки|
 |2.8`` TFT 320xRGBx240|Дисплей для изображения|
