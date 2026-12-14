@@ -25,13 +25,13 @@ def restart():
 
 pdi.PAUSE = 0.05
 pdi.FAILSAFE = True
-scripts_list = [ #False - скрипт не активен, True - скрипт активен
-    ("Скрипт 1", "Действие 1", script1, True),
-    ("Скрипт 2", "Действие 2", script2, False),
-    ("Скрипт 3", "Действие 3", script3, True),
-    ("Скрипт 4", "Действие 4", script4, True),
-    ("Скрипт 5", "Действие 5", script5, True),
-    ("Скрипт 6", "Действие 6", script6, True),
+scripts_list = [ #False - script isn't active, True - script is active
+    ("Script 1", "Action 1", script1, True),
+    ("Script 2", "Action 2", script2, False),
+    ("Script 3", "Action 3", script3, True),
+    ("Script 4", "Action 4", script4, True),
+    ("Script 5", "Action 5", script5, True),
+    ("Script 6", "Action 6", script6, True),
 ]
 
 def ahk():
