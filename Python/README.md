@@ -5,7 +5,7 @@ This folder will contain the final versions of my small programs, utilities, and
 
 Be sure to read the Python  language documentation: https://docs.python.org/3/
 
-<h4> Launch .py file in PyCharm. Set up a virtual environment </h4>
+### Launch .py file in PyCharm. Set up a virtual environment
 
 - Download python ( > 3.10 )
 - Download and launch PyCharm
@@ -17,7 +17,7 @@ Be sure to read the Python  language documentation: https://docs.python.org/3/
 - Choose directory with `python.exe`
 - Launch file using green arrow at the top
 
-<h4> Launch .py file in Visual Studio Code: </h4>
+### Launch .py file in Visual Studio Code:
 
 - Download and launch Visual Studio Code
 - Select `File`
@@ -30,7 +30,7 @@ Be sure to read the Python  language documentation: https://docs.python.org/3/
 
 Обязательно прочтите документацию по языку python: https://docs.python.org/3/
 
-<h4> Запуск .py файла в PyCharm. Настройка виртуального окружения: </h4>
+### Запуск .py файла в PyCharm. Настройка виртуального окружения:
 
 - Скачайте python ( > 3.10 )
 - Скачайте и запустите PyCharm
@@ -42,7 +42,7 @@ Be sure to read the Python  language documentation: https://docs.python.org/3/
 - Выберите директорию с `python.exe`
 - Запустите файл с помощью зелёной стрелки сверху
 
-<h4> Запуск .py файла в Visual Studio Code: </h4>
+### Запуск .py файла в Visual Studio Code:
 
 - Скачайте и запустите Visual Studio Code
 - Выберите `Файл`
