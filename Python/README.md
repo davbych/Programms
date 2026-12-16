@@ -1,6 +1,6 @@
 # Python
 
-### EN
+## EN
 This folder will contain the final versions of my small programs, utilities, and all that fun stuff written in python =D
 
 Be sure to read the Python  language documentation: https://docs.python.org/3/
@@ -25,7 +25,7 @@ Be sure to read the Python  language documentation: https://docs.python.org/3/
 - In the left panel, open `.py` file
 - Launch file in terminal Visual Studio Code: `python [file name].py`
 
-### RU
+## RU
 В этой папке будут собраны конечные версии моих небольших программок, утилит и всего такого забавного написанного на python =D
 
 Обязательно прочтите документацию по языку python: https://docs.python.org/3/
