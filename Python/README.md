@@ -5,7 +5,7 @@ This folder will contain the final versions of my small programs, utilities, and
 
 Be sure to read the Python  language documentation: https://docs.python.org/3/
 
-### Launch .py file in PyCharm. Set up a virtual environment
+#### Launch .py file in PyCharm. Set up a virtual environment
 
 - Download python ( > 3.10 )
 - Download and launch PyCharm
