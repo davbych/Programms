@@ -4,13 +4,13 @@
 
 The following components are required to assemble the playing field:
 
-|Component|Purpose|
-|:-|:-|
-|Arduino UNO|Main plate|
-|Breadboard|Connection board|
-|Analog joystick|Control of Snake, pause|
-|Button 4PIN|Restart game|
-|Buzzer (Passive)|Sounds|
+|Component            |Purpose|
+|---------------------|-|
+|Arduino UNO          |Main plate|
+|Breadboard           |Connection board|
+|Analog joystick      |Control of Snake, pause|
+|Button 4PIN          |Restart game|
+|Buzzer (Passive)     |Sounds|
 |2.8`` TFT 320xRGBx240|Display for image|
 ---
 #### Connection diagrams for each component
@@ -18,17 +18,17 @@ The following components are required to assemble the playing field:
 - 2.8`` TFT 320xRGBx240
 
 |Display pin|Arduino UNO pin|Purpose|
-|:-|:-|:-|
-|VCC|5V|Power|
-|GND|GND|Ground|
-|CS|D10|Device selection on the SPI-bus|
-|RESET|D8|Resetting the display controller|
-|DC|D9|Data or command|
-|SDI|D11|Data from Arduino to the display|
-|SCK|D13|SPI clock signal|
-|SDO|D12|Data from the display|
-|LED|3.3V|Screen backlight|
-|T_CS|3.3V|Disables the touch controller|
+|-----|----|-----|
+|VCC  |5V  |Power|
+|GND  |GND |Ground|
+|CS   |D10 |Device selection on the SPI-bus|
+|RESET|D8  |Resetting the display controller|
+|DC   |D9  |Data or command|
+|SDI  |D11 |Data from Arduino to the display|
+|SCK  |D13 |SPI clock signal|
+|SDO  |D12 |Data from the display|
+|LED  |3.3V|Screen backlight|
+|T_CS |3.3V|Disables the touch controller|
 
 - Analog joystick
 
