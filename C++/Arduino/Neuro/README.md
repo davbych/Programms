@@ -1,9 +1,4 @@
-# Neuro
+# HTML, CSS, JavaScript (Neuro)
 
-## EN
-
-...
-
-## RU
-
-..
+| Information [English](README.md) | Информация [Russian](README.RU.md) |
+|----------------------------------|------------------------------------|
