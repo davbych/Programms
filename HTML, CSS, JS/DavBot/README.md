@@ -10,7 +10,7 @@ In order for the bot code to work, you need to download the Minecraft, version, 
 Be sure to take a look doucmentation on mineflayer: https://github.com/PrismarineJS/mineflayer <br/>
 Also check out the JavaScript programming language guide to understand the syntax: https://github.com/Only-tutorials/javascript-tutorial?ysclid=mwd4izywu698175420
 
-<h4> Download library "mineflayer" in the folder with file `.js`: </h4>
+### Download library "mineflayer" in the folder with file `.js`:
 
 - Open folder with file `.js`:
   - from Windows console: `cd /d [disk]:/[path]/DavBot`
@@ -20,7 +20,7 @@ Also check out the JavaScript programming language guide to understand the synta
   - `npm install mineflayer`
   - `npm init -y`
   
-<h4> Launch bot: </h4>
+### Launch bot:
 
 - Write in Windows console or in terminal Visual Studio Code:
   - `node DavBot.js`
