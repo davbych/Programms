@@ -1,6 +1,8 @@
 # Python
 
-## EN
+| Information [English](README.md) | Информация [Russian](README.RU.md) |
+|----------------------------------|------------------------------------|
+
 This folder will contain the final versions of my small programs, utilities, and all that fun stuff written in python =D
 
 Be sure to read the Python  language documentation: https://docs.python.org/3/
