@@ -16,7 +16,9 @@
 
 - Установите библиотеку: `pip install javascript`
 - Установите библиотеку: `pip install mineflayer`
-- Запустите файл:
-  - в программе PyCharm
-  - или из терминала Visual Studio Code: `python CoordsPointer.py`
-  - или из консоли Windows: `сd /d [диск]:/[путь]/DavBot.py`
+
+### Запустите файлы:
+
+- в программе PyCharm
+- или из терминала Visual Studio Code: `python CoordsPointer.py`
+- или из консоли Windows: `сd /d [диск]:/[путь]/DavBot.py`
