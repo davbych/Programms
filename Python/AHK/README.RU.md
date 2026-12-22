@@ -7,7 +7,7 @@
 
 Также посмотрите документацию по PDI, чтобы редактировать код самостоятельно, как вам угодно! https://github.com/learncodebygaming/pydirectinput
 
-<h4> Скачайте библиотеки "pyautogui" и "pydirectinput": </h4>
+### Скачайте библиотеки "pyautogui" и "pydirectinput":
 
 - Откройте папку:
   - в PyCharm: `Файл -> Открыть... -> [папка]`
