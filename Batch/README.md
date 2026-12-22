@@ -7,8 +7,8 @@ Probably, there will be console programs written in the batch programming langua
 
 Be sure to read Batch language tutorial: https://www.wikihow.com/Write-a-Batch-File
 
-<h4> Code editing </h4>
+### Code editing
 - Batch code can be edited using Notepad, but it’s better to use Visual Studio Code.
 
-<h4> Running .bat files </h4>
+### Running .bat files
 - .bat files can be run by double‑clicking the file itself.
