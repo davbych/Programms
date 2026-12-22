@@ -1,4 +1,4 @@
-# DavBot
+# DavBot (JS)
 
 | Information [English](README.md) | Информация [Russian](README.RU.md) |
 |----------------------------------|------------------------------------|
