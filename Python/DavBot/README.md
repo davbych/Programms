@@ -16,7 +16,9 @@ Also check out the JavaScript programming language guide to understand the synta
 
 - Download library: `pip install javascript`
 - Download library: `pip install mineflayer`
-- Launch file:
-  - in programm PyCharm
-  - or from terminal Visual Studio Code: `python CoordsPointer.py`
-  - or from Windows console: `cd /d [disk]:/[path]/DavBot.py`
+
+### Launch files:
+
+- in programm PyCharm
+- or from terminal Visual Studio Code: `python CoordsPointer.py`
+- or from Windows console: `cd /d [disk]:/[path]/DavBot.py`
