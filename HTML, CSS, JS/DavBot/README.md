@@ -14,7 +14,7 @@ Also check out the JavaScript programming language guide to understand the synta
   - from Windows console: `cd /d [disk]:/[path]/DavBot`
   - or from terminal Visual Studio Code
    
--Enter into the console or terminal:
+- Enter into the console or terminal:
   - `npm install mineflayer`
   - `npm init -y`
   
