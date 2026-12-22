@@ -10,7 +10,7 @@
 Обязательно посмотрите документацию по mineflayer: https://github.com/PrismarineJS/mineflayer <br/>
 Также посмотрите гайд по языку программирования JavaScript, чтобы понимать синтаксис: https://github.com/Only-tutorials/javascript-tutorial?ysclid=mwd4izywu698175420
 
-<h4> Установите библиотеку "mineflayer" в папку с файлом `.js`: </h4>
+### Установите библиотеку "mineflayer" в папку с файлом `.js`:
 
 - Откройте папку с файлом `.js`:
   - через Windows консоль: `cd /d [диск]:/[путь]/DavBot`
@@ -20,7 +20,7 @@
   - `npm install mineflayer`
   - `npm init -y`
 
-<h4> Запустите бота: </h4>
+### Запустите бота:
 
 - Введите в консоль или в терминал Visual Studio Code:
   - `node DavBot.js`
