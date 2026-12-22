@@ -7,7 +7,8 @@
 
 Обязательно прочтите туториал по HTML, CSS, JavaScript: https://mixelte.github.io/pages/html-css-js/?ysclid=mwvsv8vk6i699286942
 
-<h4> Запуск файлов </h4>
+### Запуск файлов
+
 - Файлы .html можно запускать двойным нажатием на сам файл.
 - Файлы .js можно запускать через консоль Windows или через Visual Studio Code:
   - скачайте и запустите Visual Studio Code
